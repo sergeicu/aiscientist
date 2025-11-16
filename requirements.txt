@@ -31,7 +31,7 @@ httpx>=0.25                   # HTTP client with retry support
 aiohttp>=3.9                  # Async HTTP client
 tenacity>=8.2                 # Retry logic with exponential backoff
 
-# Author Network Extractor
+# Author Network Extractor & Neo4j Graph Database
 neo4j>=5.14                   # Neo4j driver for graph database
 geopy>=2.4                    # Geocoding
 thefuzz>=0.20                 # Fuzzy string matching
