@@ -1,10 +1,18 @@
-"""
-Custom exceptions for PubMed scraper.
-"""
+"""Custom exceptions for scrapers module."""
 
 
-class PubMedAPIError(Exception):
+class APIError(Exception):
+    """Base exception for API errors."""
+    pass
+
+
+class PubMedAPIError(APIError):
     """Base exception for PubMed API errors."""
+    pass
+
+
+class NetworkError(APIError):
+    """Raised when network request fails."""
     pass
 
 
@@ -13,6 +21,6 @@ class RateLimitError(PubMedAPIError):
     pass
 
 
-class ParseError(PubMedAPIError):
-    """Raised when XML parsing fails."""
+class ParseError(APIError):
+    """Raised when response/XML parsing fails."""
     pass
