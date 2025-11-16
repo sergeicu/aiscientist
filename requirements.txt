@@ -35,13 +35,15 @@ tenacity>=8.2                 # Retry logic with exponential backoff
 neo4j>=5.14                   # Neo4j driver for graph database
 geopy>=2.4                    # Geocoding
 thefuzz>=0.20                 # Fuzzy string matching
-networkx>=3.2                 # Network analysis (backup/testing)
+networkx>=3.2                 # Network analysis
+scipy>=1.11                   # Scientific computing (needed for networkx layouts)
 
 # Visualization and ML dependencies (Tasks 6-10)
 sentence-transformers>=2.2    # Embeddings
 umap-learn>=0.5               # Dimensionality reduction
 hdbscan>=0.8                  # Clustering
 plotly>=5.17                  # Interactive plots
+folium>=0.15                  # Map visualizations
 streamlit>=1.28               # Dashboard framework
 scikit-learn>=1.3             # Additional ML utilities
 
