@@ -1,41 +1,26 @@
+"""AI Scientist - Research Intelligence Platform.
+
+A comprehensive platform for research data collection, classification,
+analysis, and visualization.
 """
-PubMed Clinical Trial Classifier
 
-A tool for classifying PubMed articles as clinical trials using local Ollama models.
-"""
+# Classification module (original code)
+try:
+    from .classification import (
+        ArticleProcessor,
+        Config as ClassifierConfig,
+        Article,
+        ClassificationResult,
+    )
+except ImportError:
+    pass
 
-__version__ = "0.1.0"
-
-from .config import Config, get_config, set_config
-from .models import (
-    Article,
-    ClassificationResult,
-    ProcessingResult,
-    ProcessingStats,
-    TrialPhase,
-    StudyType,
-    InterventionType,
-)
-from .csv_parser import CSVParser
-from .ollama_client import OllamaClient
-from .structured_output import StructuredOutputHandler
-from .prompt_loader import PromptLoader
-from .processor import ArticleProcessor
+__version__ = '2.0.0'
 
 __all__ = [
-    "Config",
-    "get_config",
-    "set_config",
-    "Article",
-    "ClassificationResult",
-    "ProcessingResult",
-    "ProcessingStats",
-    "TrialPhase",
-    "StudyType",
-    "InterventionType",
-    "CSVParser",
-    "OllamaClient",
-    "StructuredOutputHandler",
-    "PromptLoader",
-    "ArticleProcessor",
+    # Classification
+    'ArticleProcessor',
+    'ClassifierConfig',
+    'Article',
+    'ClassificationResult',
 ]
