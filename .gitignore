@@ -17,9 +17,12 @@ parts/
 sdist/
 var/
 wheels/
+pip-wheel-metadata/
+share/python-wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
 
 # Testing
 .coverage
@@ -34,6 +37,8 @@ venv/
 ENV/
 env/
 .venv
+env.bak/
+venv.bak/
 
 # IDEs
 .vscode/
@@ -41,6 +46,9 @@ env/
 *.swp
 *.swo
 *~
+
+# Jupyter Notebook
+.ipynb_checkpoints
 
 # OS
 .DS_Store
@@ -50,6 +58,10 @@ Thumbs.db
 .env
 .env.local
 *.log
+
+# Model cache
+.cache/
+models/
 
 # Data files (optional - uncomment if needed)
 # data/
