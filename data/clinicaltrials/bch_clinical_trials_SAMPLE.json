@@ -1,0 +1,296 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT12345678",
+          "briefTitle": "Immunotherapy for Pediatric Leukemia",
+          "officialTitle": "A Phase 2 Study of CAR-T Cell Therapy in Pediatric Acute Lymphoblastic Leukemia"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2024-01-15"
+          },
+          "completionDateStruct": {
+            "date": "2026-12-31"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2026-06-30"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Boston Children's Hospital"
+          },
+          "collaborators": [
+            {
+              "name": "Dana-Farber Cancer Institute"
+            },
+            {
+              "name": "National Cancer Institute"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "This study evaluates CAR-T cell therapy in children with relapsed/refractory ALL.",
+          "detailedDescription": "Detailed protocol description would go here..."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Acute Lymphoblastic Leukemia",
+            "Pediatric Cancer"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "Biological",
+              "name": "CAR-T Cell Therapy"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Complete Remission Rate"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Overall Survival"
+            },
+            {
+              "measure": "Progression-Free Survival"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "sex": "ALL",
+          "minimumAge": "1 Year",
+          "maximumAge": "21 Years",
+          "eligibilityCriteria": "Inclusion: Relapsed/refractory ALL, Age 1-21..."
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "N/A",
+            "interventionModel": "SINGLE_GROUP",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 50,
+            "type": "ESTIMATED"
+          }
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Boston Children's Hospital",
+              "city": "Boston",
+              "state": "Massachusetts",
+              "country": "United States"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT87654321",
+          "briefTitle": "Gene Therapy for Duchenne Muscular Dystrophy",
+          "officialTitle": "Phase 1/2 Trial of AAV-Mediated Gene Transfer in Duchenne Muscular Dystrophy"
+        },
+        "statusModule": {
+          "overallStatus": "ACTIVE_NOT_RECRUITING",
+          "startDateStruct": {
+            "date": "2022-03-01"
+          },
+          "completionDateStruct": {
+            "date": "2025-06-30"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2024-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Boston Children's Hospital"
+          },
+          "collaborators": [
+            {
+              "name": "University of Florida"
+            },
+            {
+              "name": "National Institute of Neurological Disorders and Stroke"
+            }
+          ]
+        },
+        "descriptionModule": {
+          "briefSummary": "This study evaluates gene therapy for Duchenne muscular dystrophy.",
+          "detailedDescription": "AAV-mediated micro-dystrophin gene transfer..."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Duchenne Muscular Dystrophy",
+            "Muscular Dystrophy"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": [
+            {
+              "type": "Genetic",
+              "name": "AAV-Micro-Dystrophin"
+            }
+          ]
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Safety and Tolerability"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Muscle Dystrophin Expression"
+            },
+            {
+              "measure": "Motor Function"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "sex": "MALE",
+          "minimumAge": "4 Years",
+          "maximumAge": "12 Years",
+          "eligibilityCriteria": "Inclusion: DMD diagnosis, Age 4-12 years..."
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "designInfo": {
+            "allocation": "NON_RANDOMIZED",
+            "interventionModel": "SEQUENTIAL",
+            "primaryPurpose": "TREATMENT",
+            "maskingInfo": {
+              "masking": "NONE"
+            }
+          },
+          "enrollmentInfo": {
+            "count": 24,
+            "type": "ACTUAL"
+          }
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Boston Children's Hospital",
+              "city": "Boston",
+              "state": "Massachusetts",
+              "country": "United States"
+            },
+            {
+              "facility": "University of Florida",
+              "city": "Gainesville",
+              "state": "Florida",
+              "country": "United States"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT11223344",
+          "briefTitle": "Observational Study of Rare Genetic Disorders",
+          "officialTitle": "Natural History Study of Rare Genetic Disorders in Pediatric Patients"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "startDateStruct": {
+            "date": "2023-06-01"
+          },
+          "completionDateStruct": {
+            "date": "2028-06-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-12-31"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "Boston Children's Hospital"
+          },
+          "collaborators": []
+        },
+        "descriptionModule": {
+          "briefSummary": "This observational study collects data on rare genetic disorders.",
+          "detailedDescription": "Long-term follow-up of patients with rare genetic conditions..."
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Rare Diseases",
+            "Genetic Disorder"
+          ]
+        },
+        "armsInterventionsModule": {
+          "interventions": []
+        },
+        "outcomesModule": {
+          "primaryOutcomes": [
+            {
+              "measure": "Disease Progression"
+            },
+            {
+              "measure": "Quality of Life"
+            }
+          ],
+          "secondaryOutcomes": [
+            {
+              "measure": "Biomarker Analysis"
+            }
+          ]
+        },
+        "eligibilityModule": {
+          "sex": "ALL",
+          "minimumAge": "0 Years",
+          "maximumAge": "18 Years",
+          "eligibilityCriteria": "Inclusion: Diagnosis of rare genetic disorder..."
+        },
+        "designModule": {
+          "studyType": "OBSERVATIONAL",
+          "phases": [],
+          "designInfo": {
+            "observationalModel": "COHORT",
+            "timePerspective": "PROSPECTIVE"
+          },
+          "enrollmentInfo": {
+            "count": 500,
+            "type": "ESTIMATED"
+          }
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": "Boston Children's Hospital",
+              "city": "Boston",
+              "state": "Massachusetts",
+              "country": "United States"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
