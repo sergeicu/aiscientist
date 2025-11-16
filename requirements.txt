@@ -40,6 +40,7 @@ scipy>=1.11                   # Scientific computing (needed for networkx layout
 
 # Visualization and ML dependencies (Tasks 6-10)
 sentence-transformers>=2.2    # Embeddings
+chromadb>=0.4.0               # Vector database for similarity search
 umap-learn>=0.5               # Dimensionality reduction
 hdbscan>=0.8                  # Clustering
 plotly>=5.17                  # Interactive plots

@@ -63,6 +63,9 @@ venv.bak/
 # Neo4j
 .neo4j/
 
+# ChromaDB
+data/chroma/
+
 # Model cache
 .cache/
 models/
